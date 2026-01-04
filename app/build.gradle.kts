@@ -27,7 +27,7 @@ android {
         viewBinding = true
         aidl = true
     }
-    namespace = "io.nekohasekai.sagernet"
+    namespace = "com.dtech.vpn"
     packaging {
         jniLibs {
             useLegacyPackaging = true

@@ -7,8 +7,8 @@
         android:shortcutShortLabel="@string/quick_toggle">
         <intent
             android:action="android.intent.action.MAIN"
-            android:targetClass="io.nekohasekai.sagernet.QuickToggleShortcut"
-            android:targetPackage="moe.nb4a" />
+            android:targetClass="com.dtech.vpn.QuickToggleShortcut"
+            android:targetPackage="com.dtech.vpn" />
     </shortcut>
     <shortcut
         android:icon="@drawable/ic_qu_camera_launcher"
@@ -17,7 +17,7 @@
         android:shortcutShortLabel="@string/add_profile_methods_scan_qr_code">
         <intent
             android:action="android.intent.action.MAIN"
-            android:targetClass="io.nekohasekai.sagernet.ui.ScannerActivity"
-            android:targetPackage="moe.nb4a" />
+            android:targetClass="com.dtech.vpn.ui.ScannerActivity"
+            android:targetPackage="com.dtech.vpn" />
     </shortcut>
 </shortcuts>
